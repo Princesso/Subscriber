@@ -1,15 +1,20 @@
 body {
   margin: 0px 0px;
   height:100vh;
-  background-image: linear-gradient( rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://scontent-los2-1.xx.fbcdn.net/v/t1.0-9/35431169_1725571377510779_3803552612758847488_n.jpg?_nc_cat=109&oh=6d5af52be9f5d89b8ad47fef1ad2de9c&oe=5C16B438");
+  /* The original Facebook CDN photo URL expired in December 2018 and the image
+     is not stored in this repository, so the page keeps the plain grey backdrop
+     that the expired image leaves behind. */
+  background-color: #ffffff;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
   background-repeat: no-repeat;
   background-size: cover;
 }
 
-.button {
-  display: flex;
+/* The Mailchimp embed stylesheet sets margin on #mc_embed_signup .button,
+   so this selector is specific enough to keep the intended placement. */
+div#mc_embed_signup .button {
   margin-left: 40%;
-  margin-top:18%;
+  margin-top: 18%;
 }
 .subscribe-button{
   border-radius: 9px;
@@ -34,8 +39,8 @@ p {
   .home-title{
     margin-top: 40%;
    }
-   .button {
+   div#mc_embed_signup .button {
     margin-left: 35%;
-    margin-top:50%;
+    margin-top: 50%;
   }
 }
